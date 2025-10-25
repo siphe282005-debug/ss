@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GQAMISA SOLUTIONS (PTY) LTD</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f9f9;
+      color: #333;
+    }
+    header {
+      background-color: #00796b;
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+    }
+    nav {
+      background-color: #004d40;
+      padding: 10px 40px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #00796b;
+      border-bottom: 2px solid #b2dfdb;
+      padding-bottom: 5px;
+    }
+    .service-category {
+      background-color: #e0f2f1;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-left: 5px solid #00796b;
+    }
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    .pricing-table th, .pricing-table td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+    }
+    .pricing-table th {
+      background-color: #b2dfdb;
+    }
+    footer {
+      background-color: #004d40;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .highlight {
+      color: #004d40;
+      font-weight: bold;
+    }
+    .contact-box {
+      background-color: #e0f2f1;
+      padding: 24px 20px;
+      border-radius: 10px;
+      margin: 30px auto 0 auto;
+      max-width: 500px;
+      box-shadow: 0 4px 14px rgba(0,121,107,0.09);
+      text-align: left;
+    }
+    .contact-box p {
+      margin: 10px 0;
+    }
+    .contact-box a {
+      color: #00796b;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>GQAMISA SOLUTIONS (PTY) LTD</h1>
+  <p>Professional Cleaning Services Across Gauteng</p>
+</header>
+
+<nav>
+  <a href="#services">Services</a>
+  <a href="#mission">Mission</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="services">
+  <h2>Our Services</h2>
+
+  <div class="service-category">
+    <h3>Residential Cleaning</h3>
+    <ul>
+      <li>Bathroom deep clean</li>
+      <li>Kitchen sanitization</li>
+      <li>Dusting, vacuuming, mopping, and polishing</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>Office Cleaning</h3>
+    <ul>
+      <li>Workstation and reception area sanitization</li>
+      <li>Conference room upkeep</li>
+      <li>Restroom deep cleaning</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>Deep Cleaning</h3>
+    <ul>
+      <li>Appliance interiors</li>
+      <li>Baseboards, trims, and light fixtures</li>
+      <li>Cabinet interiors</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>Move-In/Move-Out Cleaning</h3>
+    <ul>
+      <li>Full-room deep cleaning</li>
+      <li>Appliance and cabinet detailing</li>
+      <li>Final inspection-ready finish</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>Church Cleaning</h3>
+    <ul>
+      <li>Sanctuary and pulpit cleaning</li>
+      <li>Seating and carpet care</li>
+      <li>Restroom and kitchen sanitization</li>
+      <li>Post-event cleanup and preparation</li>
+    </ul>
+  </div>
+
+  <div class="service-category">
+    <h3>School Cleaning</h3>
+    <ul>
+      <li>Classroom and hallway maintenance</li>
+      <li>Desk and chair sanitization</li>
+      <li>Staff room and restroom cleaning</li>
+      <li>After-hours or holiday deep cleans</li>
+    </ul>
+  </div>
+</section>
+
+<section id="mission">
+  <h2>Our Mission & Vision</h2>
+  <p><span class="highlight">Mission:</span> To deliver exceptional cleaning services that elevate hygiene, dignity, and professionalism in every space. We aim to uplift communities through initiatives like donating school shoes and sanitary pads to underprivileged learners.</p>
+  <p><span class="highlight">Vision:</span> A South Africa where cleanliness is a standard, not a luxury. We strive to be a leader in cleaning services and social impact—blending business with purpose.</p>
+</section>
+
+<section id="pricing">
+  <h2>Pricing</h2>
+
+  <h3>Office Cleaning</h3>
+  <table class="pricing-table">
+    <tr><th>Service Type</th><th>Rate</th></tr>
+    <tr><td>Hourly</td><td>R350–R500</td></tr>
+    <tr><td>Daily</td><td>R800–R1,500</td></tr>
+    <tr><td>Weekly</td><td>R4,000–R7,500</td></tr>
+    <tr><td>Monthly</td><td>R16,000–R30,000</td></tr>
+    <tr><td>Carpet Cleaning</td><td>R500–R1,000/room</td></tr>
+    <tr><td>Window Cleaning</td><td>R200–R500/window</td></tr>
+    <tr><td>Deep Cleaning</td><td>R1,000–R3,000/visit</td></tr>
+  </table>
+
+  <h3>School Cleaning</h3>
+  <table class="pricing-table">
+    <tr><th>Service Type</th><th>Rate</th></tr>
+    <tr><td>Hourly</td><td>R400</td></tr>
+    <tr><td>Daily</td><td>R600–R1,200</td></tr>
+    <tr><td>Weekly</td><td>R3,000–R5,000</td></tr>
+    <tr><td>Classroom</td><td>R300–R600</td></tr>
+    <tr><td>Hallway/Stairwell</td><td>R500–R1,000</td></tr>
+    <tr><td>Deep Cleaning</td><td>R1,500–R3,500</td></tr>
+  </table>
+
+  <h3>Church Cleaning</h3>
+  <table class="pricing-table">
+    <tr><th>Service Type</th><th>Rate</th></tr>
+    <tr><td>Hourly</td><td>R100–R180</td></tr>
+    <tr><td>Daily</td><td>R500–R1,000</td></tr>
+    <tr><td>Weekly</td><td>R2,500–R5,000</td></tr>
+    <tr><td>Deep Cleaning</td><td>R1,000–R2,500</td></tr>
+  </table>
+
+  <h3>Residential Cleaning</h3>
+  <table class="pricing-table">
+    <tr><th>Home Size</th><th>Basic Cleaning</th><th>Deep Cleaning</th></tr>
+    <tr><td>3–5 Rooms</td><td>R650</td><td>R1,800</td></tr>
+    <tr><td>6–7 Rooms</td><td>R880</td><td>R2,000</td></tr>
+    <tr><td>8–9 Rooms</td><td>R1,150</td><td>R2,400</td></tr>
+    <tr><td>10+ Rooms</td><td>R1,200</td><td>R3,200</td></tr>
+  </table>
+
+  <h3>Additional Services</h3>
+  <ul>
+    <li>Special Event Cleaning: R500–R2,000</li>
+    <li>One-Time Deep Cleaning: R1,500–R5,000</li>
+    <li>Long-Term Contracts: 5–10% discount for 6-month or 1-year agreements</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact-box">
+    <p><strong>Address:</strong> 48C Meadowlands Hostel, Soweto, 1852, South Africa</p>
+    <p><strong>Phone:</strong> <a href="tel:+27787767866">078 776 7866</a></p>
+    <p><strong>Email:</strong> <a href="mailto:gqamisasolutions@gmail.com">gqamisasolutions@gmail.com</a></p>
+    <p><strong>Business Hours:</strong> Sunday–Friday, 7:00 AM–6:00 PM (Closed Saturdays)</p>
+    <p><strong>Service Area:</strong> Soweto, Johannesburg, Pretoria, Ekurhuleni & surrounding Gauteng communities.</p>
+    <p><a href="mailto:gqamisasolutions@gmail.com">Request a Quote</a></p>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 GQAMISA SOLUTIONS (PTY) LTD — Proudly serving Gauteng
+</footer>
+
+</body>
+</html>
